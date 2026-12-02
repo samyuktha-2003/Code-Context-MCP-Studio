@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "code-context": {
+      "command": "java",
+      "args": [
+        "-jar",
+        "c:\\mphasis\\code_cafe3\\target\\code-context-mcp-server-1.0.0.jar",
+        "--mcp-stdio"
+      ],
+      "env": {
+        "CODE_CONTEXT_EMBEDDING_PROVIDER": "LOCAL",
+        "CODE_CONTEXT_EMBEDDING_FALLBACK": "true"
+      }
+    }
+  }
+}

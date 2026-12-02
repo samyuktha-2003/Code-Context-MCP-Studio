@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: code-context-mcp-server
+  main:
+    banner-mode: off
+
+server:
+  port: ${SERVER_PORT:8080}
+
+codecontext:
+  data-dir: ${CODE_CONTEXT_DATA_DIR:}
+  default-repo: ${CODE_CONTEXT_REPO:}
+  embedding-provider: ${CODE_CONTEXT_EMBEDDING_PROVIDER:LOCAL}
+  embedding-model: ${CODE_CONTEXT_EMBEDDING_MODEL:code-semantic-local-v1}
+  embedding-url: ${CODE_CONTEXT_EMBEDDING_URL:}
+  embedding-fallback: ${CODE_CONTEXT_EMBEDDING_FALLBACK:true}
